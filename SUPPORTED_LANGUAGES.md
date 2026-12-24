@@ -39,6 +39,7 @@ The table below shows the full list of languages (and corresponding classes/alia
 | BBCode                  | bbcode                 | [highlightjs-bbcode](https://github.com/RedGuy12/highlightjs-bbcode) |
 | Bicep                   | bicep                  | [highlightjs-bicep](https://github.com/Azure/bicep/blob/main/docs/highlighting.md#highlightjs) |
 | Blade (Laravel)         | blade                  | [highlightjs-blade](https://github.com/miken32/highlightjs-blade) |
+| Blood                   | blood                  | [highlightjs-blood](https://github.com/blood-school/highlightjs-blood) |
 | Blyx                    | blyx                   | [highlightjs-blyx](https://github.com/Rahulchaube1/highlightjs-blyx) |
 | BNF                     | bnf                    |         |
 | BQN                     | bqn                    | [highlightjs-bqn](https://github.com/razetime/highlightjs-bqn) |
